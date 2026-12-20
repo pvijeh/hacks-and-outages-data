@@ -1,0 +1,12 @@
+date,target,country_or_region,category,cause,impact_summary
+2024-02,Change Healthcare,United States,Healthcare / billing,ALPHV/BlackCat ransomware,Nationwide pharmacy and claims halt; $3.09B UnitedHealth impact; $9B+ provider loans
+2024-07,CrowdStrike Falcon update,Global,Endpoint security / IT,Accidental content update,8.5M Windows machines crashed; ~$5.4B Fortune 500 direct loss (Parametrix)
+2025-06,Bank Sepah & Nobitex,Iran,Banking / crypto,Predatory Sparrow cyberattack,Bank Sepah wiper; $90M+ crypto burned at Nobitex
+2025-12,Polish energy sites,Poland,Energy / grid,DynoWiper (Sandworm/Electrum),30+ renewable sites and heat plant serving ~500k people disrupted; no grid blackout
+2026-03,AWS Middle East,Middle East,Cloud infrastructure,Physical drone strikes,Two regions impaired; some data reportedly unrecoverable
+2026-03,Oracle Cloud US East (Ashburn),United States,Cloud infrastructure,Software/cloud outage,39h 16m outage (ControlPlane tracker)
+2026-05,Microsoft Azure West US 2,United States,Cloud infrastructure,Software/cloud outage,22h 06m outage (ControlPlane tracker)
+2026-06,Iranian state-bank cards,Iran,Banking / payments,Reported cyberattack,Disruption to state-bank card and payment services
+2026-07,Minnesota municipal water,United States,Water utilities,CyberAv3ngers / Iran-linked,Exposed PLCs targeted; forced manual operation
+2026-08,UK small power generator,United Kingdom,Power generation,Iran-linked attribution reported,Four-day shutdown of small power generator
+2026-10,Google Cloud London,United Kingdom,Cloud infrastructure,Power fault,Disrupted Royal Mail, Revolut, HSBC, and Lloyds

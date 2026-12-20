@@ -1,0 +1,12 @@
+year,period,itrc_us_compromises,fbi_ic3_losses_usd_billions,notes
+2016,full_year,1099,1.45,Baseline year
+2017,full_year,1506,1.42,
+2018,full_year,1175,2.71,
+2019,full_year,1278,3.50,
+2020,full_year,1107,4.20,
+2021,full_year,1859,6.90,
+2022,full_year,1798,10.30,
+2023,full_year,3202,12.50,
+2024,full_year,3152,16.60,
+2025,full_year,3322,20.88,Record full-year IC3 losses
+2026,Q1_Q3_YTD,3064,,Q3 2026 alone had 1266 compromises (+50% YoY; 5064 annualized pace); 573M+ victim notices YTD

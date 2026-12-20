@@ -1,0 +1,7 @@
+year,operators_reporting_impactful_outage_pct,multiple_vs_2020,notes
+2020,78,1.00,Share of operators reporting an impactful outage in prior 3 years (Uptime Institute)
+2021,69,0.88,
+2022,60,0.77,
+2023,55,0.71,
+2024,53,0.68,
+2025,50,0.64,57% reported recent major outage >$100k; 20% reported >$1M
